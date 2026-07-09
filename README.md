@@ -483,7 +483,7 @@ hash -r
 cd $INSTALL_ROOT/src
 
 # Double check the repo URL before cloning
-git clone -b debugOct29 https://github.com/sujaldave/svMultiPhysics
+git clone -b resisWTrilinos https://github.com/sujaldave/svMultiPhysics
 
 cd svMultiPhysics
 mkdir -p build-trilinos
